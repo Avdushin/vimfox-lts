@@ -771,3 +771,4 @@ See [Trademark Guidelines](https://github.com/LibreTranslate/LibreTranslate/blob
 
 - [Español (README)](docs/README.es.md)
 
+lol
